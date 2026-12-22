@@ -146,7 +146,11 @@ streamlit run capstone.py
 Then open [http://localhost:8501](http://localhost:8501) in your browser.
 
 ---
+## Demo Link
 
+https://drive.google.com/file/d/12i324srMtW_Xby27qymKI8gtk3mbhEb0/view?usp=sharing
+
+---
 ## Metrics
 
 | Metric | Description |
